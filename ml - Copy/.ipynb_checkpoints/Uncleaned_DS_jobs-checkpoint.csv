@@ -1,0 +1,660 @@
+Job Title,Company Name,Rating,Location,Salary Estimate,Size,Type of Ownership,Industry,Sector,Founded,Revenue
+Data Scientist,DataTech Solutions Inc. ,3.1,"Berlin, Germany",131482 - 147179 USD yearly,1-10,Private,AI & Robotics,Technology,1994.0,$100 million - $500 million
+Machine Learning Engineer,NeuroData Systems Inc.,,"New York, USA",80926 - 136679 USD yearly,51-200,Subsidiary,Analytics,Technology,2001.0,<$5 million
+Business Intelligence Specialist,AI Future Ltd ,,"New York, USA",130284 - 148464 USD yearly,1-10,-,Cloud Computing,Healthcare,,$100 million - $500 million
+Machine Learning Engineer,AI Future Ltd,,"Berlin, Germany","73,238 - 108,149",201-500,Self-employed,Consulting,Technology,,$5 million - $10 million
+Data Analyst,"AI Future Ltd
+",3.8,"London, UK","95,382 - 147,325 USD per annum",1001-5000,Subsidiary,Information Technology,Technology,,$50 million - $100 million
+Data Analyst,"AI Future Ltd
+",,"Toronto, Canada",111856 - 163985 USD yearly,11-50,Subsidiary,Analytics,Technology,,$500 million - $1 billion
+Data Engineer,NextGen Analytics Inc.,3.4,"San Francisco, USA","66,175 - 83,360 USD per annum",1001-5000,Public Company,E-commerce,Retail,,$50 million - $100 million
+Data Engineer,VisionAI ,4.9,"Berlin, Germany","130,381 - 189,590",5001-10000,Self-employed,Consulting,Software & Services,,$5 million - $10 million
+Business Intelligence Specialist,DataTech Solutions Inc. ,4.9,"San Francisco, USA","141,959 - 171,517 USD per annum",11-50,Subsidiary,Analytics,Retail,2013.0,$100 million - $500 million
+Data Analyst,VisionAI,,"Bangalore, India","91,571 - 138,753 USD",1-10,Self-employed,Healthcare AI,Software & Services,2014.0,$5 million - $10 million
+Business Intelligence Specialist,"NeuroData Systems
+",,"Toronto, Canada","86,365 - 143,088",201-500,Self-employed,Consulting,Services,,<$5 million
+Machine Learning Engineer,InsightNow,3.3,"Cape Town, South Africa","69,305 - 125,694 USD",11-50,Private,Information Technology,Consulting,1984.0,$10 million - $50 million
+Business Intelligence Specialist,"InsightNow
+",,"Toronto, Canada","113,354 - 135,832 USD",1-10,Self-employed,E-commerce,Consulting,,$50 million - $100 million
+Data Scientist,AI Future Ltd,,"Berlin, Germany",84931 - 130077 USD yearly,11-50,Government,Analytics,Consulting,2009.0,$1 billion+
+Data Scientist,VisionAI,2.6,"Berlin, Germany",90982 - 111881 USD yearly,201-500,Government,Business Intelligence,Services,1983.0,$50 million - $100 million
+Data Scientist,NextGen Analytics ,,"Bangalore, India",132845 - 186221 USD yearly,11-50,Public Company,Cloud Computing,Technology,1983.0,$500 million - $1 billion
+Data Analyst,DataTech Solutions Inc.,4.0,"New York, USA","70,500 - 92,678 USD",501-1000,Private,Business Intelligence,Services,1987.0,$100 million - $500 million
+Data Engineer,DataTech Solutions Inc.,,"Bangalore, India","101,180 - 126,822",201-500,Public Company,Cloud Computing,Services,2000.0,<$5 million
+Business Intelligence Specialist,InfoWave,2.7,"San Francisco, USA","105,745 - 120,253 USD per annum",51-200,Subsidiary,Analytics,Services,,$100 million - $500 million
+Data Engineer,DataTech Solutions Inc. ,4.8,"London, UK","74,029 - 132,684 USD per annum",51-200,Subsidiary,Business Intelligence,Healthcare,2001.0,$500 million - $1 billion
+Data Analyst,NeuroData Systems Inc.,3.1,"Berlin, Germany","96,265 - 109,154 USD",51-200,Public Company,Cloud Computing,Technology,,$100 million - $500 million
+Data Scientist,AI Future Ltd,4.9,"San Francisco, USA",N/A,51-200,-,Analytics,Services,1988.0,$10 million - $50 million
+Data Analyst,DataTech Solutions Inc. ,3.0,"Berlin, Germany","133,385 - 170,017 USD per annum",11-50,Public Company,Analytics,Services,1981.0,$500 million - $1 billion
+Data Analyst,"NextGen Analytics
+",3.2,"Paris, France","121,694 - 146,271 USD per annum",5001-10000,Government,Consulting,Consulting,1994.0,<$5 million
+Machine Learning Engineer,NextGen Analytics ,3.2,"Bangalore, India","126,768 - 162,961",1-10,Private,Cloud Computing,Technology,,<$5 million
+Data Scientist,InfoWave Inc.,,"Paris, France",127033 - 144611 USD yearly,501-1000,Public Company,Cloud Computing,Software & Services,2007.0,$100 million - $500 million
+Data Engineer,InsightNow ,,"Cape Town, South Africa","76,334 - 133,503",501-1000,Subsidiary,E-commerce,Consulting,,$100 million - $500 million
+Machine Learning Engineer,InsightNow Inc.,,"London, UK","99,446 - 136,058 USD",51-200,Subsidiary,Business Intelligence,Services,,$50 million - $100 million
+Business Intelligence Specialist,"VisionAI
+",3.8,"Berlin, Germany","147,012 - 198,492",1-10,Public Company,Cloud Computing,Technology,1992.0,<$5 million
+Data Scientist,InsightNow Inc.,4.0,"Sydney, Australia","142,544 - 190,271 USD per annum",1001-5000,Self-employed,E-commerce,Services,2005.0,$5 million - $10 million
+Data Scientist,AI Future Ltd Inc.,,"New York, USA","75,906 - 115,820 USD per annum",5001-10000,Government,Consulting,Services,,$1 billion+
+Data Engineer,"VisionAI
+",,"Sydney, Australia","92,406 - 144,195",5001-10000,-,Healthcare AI,Healthcare,,$50 million - $100 million
+Data Scientist,"Cloudify Corp.
+",,"San Francisco, USA",N/A,11-50,Public Company,E-commerce,Healthcare,1989.0,<$5 million
+Business Intelligence Specialist,NextGen Analytics ,,"New York, USA","115,069 - 150,593 USD",5001-10000,-,E-commerce,Services,,$10 million - $50 million
+Business Intelligence Specialist,"NextGen Analytics
+",,"Paris, France",110968 - 142996 USD yearly,1001-5000,Public Company,Healthcare AI,Technology,2019.0,$50 million - $100 million
+Data Engineer,InfoWave,,"London, UK","83,819 - 97,114",201-500,Subsidiary,Business Intelligence,Services,,$1 billion+
+Business Intelligence Specialist,Cloudify Corp. Inc.,3.1,"Sydney, Australia",N/A,501-1000,Private,Consulting,Technology,1984.0,$1 billion+
+Data Scientist,"InsightNow
+",4.6,"Toronto, Canada",N/A,1001-5000,Private,Business Intelligence,Services,,$5 million - $10 million
+Data Engineer,InfoWave,4.4,"Bangalore, India",N/A,1-10,Subsidiary,E-commerce,Services,1992.0,$100 million - $500 million
+Machine Learning Engineer,AI Future Ltd ,4.6,"Cape Town, South Africa",105508 - 150421 USD yearly,1001-5000,Subsidiary,AI & Robotics,Retail,2001.0,$1 billion+
+Business Intelligence Specialist,VisionAI,,"Sydney, Australia","117,080 - 138,623",501-1000,-,Healthcare AI,Services,,$10 million - $50 million
+Machine Learning Engineer,AI Future Ltd ,4.7,"Sydney, Australia","147,580 - 182,417",1-10,Government,Consulting,Technology,2011.0,$10 million - $50 million
+Data Analyst,DeepAI Labs ,,"San Francisco, USA",N/A,11-50,Private,Business Intelligence,Healthcare,,$100 million - $500 million
+Machine Learning Engineer,VisionAI Inc.,3.6,"Berlin, Germany","113,005 - 168,341 USD per annum",51-200,Self-employed,Consulting,Services,,$50 million - $100 million
+Data Engineer,DeepAI Labs ,,"Bangalore, India","75,814 - 133,084 USD per annum",51-200,Private,Analytics,Technology,,$10 million - $50 million
+Data Engineer,NeuroData Systems ,5.0,"Bangalore, India","83,519 - 113,328 USD",1001-5000,-,Analytics,Consulting,1982.0,$100 million - $500 million
+Data Analyst,Quantify Co. Inc.,2.8,"Cape Town, South Africa","122,746 - 161,612",11-50,Private,Cloud Computing,Services,1987.0,$50 million - $100 million
+Business Intelligence Specialist,AI Future Ltd,,"Berlin, Germany",75525 - 122098 USD yearly,501-1000,-,Business Intelligence,Retail,,$50 million - $100 million
+Data Analyst,InfoWave Inc.,3.3,"Cape Town, South Africa","73,006 - 132,992 USD per annum",1001-5000,Public Company,Cloud Computing,Healthcare,1985.0,$5 million - $10 million
+Machine Learning Engineer,NeuroData Systems,,"Sydney, Australia","121,592 - 150,679 USD",11-50,Subsidiary,Cloud Computing,Healthcare,2009.0,$500 million - $1 billion
+Machine Learning Engineer,"Cloudify Corp.
+",3.6,"London, UK","78,643 - 93,322 USD",11-50,Subsidiary,Cloud Computing,Services,,$500 million - $1 billion
+Data Analyst,NextGen Analytics ,,"Sydney, Australia",N/A,1-10,Government,Consulting,Retail,1996.0,<$5 million
+Machine Learning Engineer,InfoWave,,"Cape Town, South Africa",N/A,5001-10000,Public Company,Healthcare AI,Retail,,$5 million - $10 million
+Data Engineer,NextGen Analytics Inc.,,"Tokyo, Japan","102,081 - 155,998 USD",5001-10000,Public Company,Consulting,Services,,$500 million - $1 billion
+Business Intelligence Specialist,NeuroData Systems,,"Bangalore, India","112,976 - 156,700 USD",1001-5000,-,Healthcare AI,Services,1983.0,$100 million - $500 million
+Data Analyst,InfoWave Inc.,4.1,"Toronto, Canada",77172 - 106048 USD yearly,1001-5000,Government,AI & Robotics,Software & Services,2020.0,$500 million - $1 billion
+Machine Learning Engineer,Cloudify Corp.,3.9,"Toronto, Canada","74,871 - 115,112 USD",1001-5000,Public Company,Healthcare AI,Healthcare,,$50 million - $100 million
+Business Intelligence Specialist,"VisionAI
+",3.6,"Paris, France","138,561 - 181,869 USD per annum",5001-10000,Private,Cloud Computing,Services,,$1 billion+
+Data Scientist,Cloudify Corp. ,,"London, UK","123,483 - 156,101",501-1000,-,E-commerce,Services,2000.0,$500 million - $1 billion
+Machine Learning Engineer,InfoWave Inc.,,"New York, USA",121993 - 178210 USD yearly,201-500,Self-employed,Analytics,Services,1982.0,$100 million - $500 million
+Data Engineer,DeepAI Labs,,"Berlin, Germany","119,890 - 130,895 USD per annum",201-500,Self-employed,Analytics,Software & Services,,$10 million - $50 million
+Data Engineer,NextGen Analytics,,"Tokyo, Japan","123,956 - 169,412 USD",501-1000,Private,Business Intelligence,Healthcare,1998.0,$500 million - $1 billion
+Data Scientist,NextGen Analytics,4.4,"Sydney, Australia","99,251 - 111,148 USD",51-200,Private,Cloud Computing,Consulting,,$5 million - $10 million
+Machine Learning Engineer,NeuroData Systems Inc.,3.9,"London, UK","139,887 - 174,957 USD per annum",201-500,-,Analytics,Technology,,$50 million - $100 million
+Data Analyst,DataTech Solutions Inc. Inc.,4.8,"Berlin, Germany","105,293 - 153,800",1001-5000,Government,Cloud Computing,Services,1999.0,$50 million - $100 million
+Business Intelligence Specialist,"AI Future Ltd
+",,"Cape Town, South Africa",98696 - 110133 USD yearly,51-200,Private,Information Technology,Retail,,$1 billion+
+Machine Learning Engineer,InfoWave ,3.0,"Cape Town, South Africa","146,400 - 201,020 USD per annum",1001-5000,Private,Information Technology,Consulting,2008.0,$100 million - $500 million
+Data Analyst,Quantify Co.,,"Paris, France","77,322 - 122,672",501-1000,-,Cloud Computing,Technology,,$1 billion+
+Data Analyst,DeepAI Labs,3.7,"London, UK",89571 - 143894 USD yearly,5001-10000,-,Consulting,Software & Services,2005.0,$10 million - $50 million
+Data Engineer,AI Future Ltd Inc.,,"Cape Town, South Africa","143,695 - 178,039 USD",1001-5000,Public Company,Healthcare AI,Software & Services,,$100 million - $500 million
+Machine Learning Engineer,AI Future Ltd Inc.,,"Paris, France",N/A,1-10,Private,Cloud Computing,Services,1987.0,$5 million - $10 million
+Data Engineer,Quantify Co. Inc.,,"Cape Town, South Africa","80,253 - 117,442 USD",5001-10000,Government,E-commerce,Consulting,,$5 million - $10 million
+Business Intelligence Specialist,"VisionAI
+",4.6,"Tokyo, Japan","144,518 - 178,024 USD",201-500,Subsidiary,Business Intelligence,Software & Services,2009.0,$500 million - $1 billion
+Machine Learning Engineer,InfoWave,,"Toronto, Canada","134,000 - 157,448 USD",5001-10000,-,Business Intelligence,Retail,1993.0,$10 million - $50 million
+Machine Learning Engineer,InfoWave,3.2,"London, UK","82,871 - 100,075 USD",11-50,Private,Consulting,Technology,,<$5 million
+Machine Learning Engineer,Cloudify Corp.,,"San Francisco, USA",N/A,1-10,Government,Healthcare AI,Consulting,2012.0,$50 million - $100 million
+Data Engineer,InsightNow,,"Sydney, Australia",64082 - 78068 USD yearly,5001-10000,Government,E-commerce,Healthcare,,$500 million - $1 billion
+Business Intelligence Specialist,AI Future Ltd,3.3,"Berlin, Germany",N/A,501-1000,Self-employed,Consulting,Services,,$50 million - $100 million
+Data Engineer,InfoWave Inc.,2.7,"San Francisco, USA",88183 - 126368 USD yearly,11-50,Government,Consulting,Services,,$500 million - $1 billion
+Data Scientist,DeepAI Labs Inc.,,"Tokyo, Japan","122,163 - 136,562 USD",5001-10000,Private,AI & Robotics,Services,,$1 billion+
+Machine Learning Engineer,NeuroData Systems,,"Berlin, Germany",147207 - 206377 USD yearly,5001-10000,Self-employed,Information Technology,Consulting,,$10 million - $50 million
+Data Scientist,"InfoWave
+",,"Toronto, Canada","105,890 - 152,345",1-10,Subsidiary,Business Intelligence,Services,2015.0,$100 million - $500 million
+Data Analyst,"DataTech Solutions Inc.
+",,"Tokyo, Japan",83777 - 103165 USD yearly,1-10,Public Company,Information Technology,Software & Services,2013.0,$50 million - $100 million
+Business Intelligence Specialist,VisionAI ,,"Tokyo, Japan","134,395 - 183,469 USD",1-10,Public Company,Analytics,Retail,1983.0,$10 million - $50 million
+Business Intelligence Specialist,NextGen Analytics Inc.,,"Bangalore, India","127,154 - 144,613",201-500,Private,Cloud Computing,Healthcare,,$100 million - $500 million
+Data Analyst,"DataTech Solutions Inc.
+",3.5,"New York, USA","87,686 - 106,679",51-200,Subsidiary,AI & Robotics,Software & Services,,$5 million - $10 million
+Machine Learning Engineer,"NextGen Analytics
+",,"Berlin, Germany","65,544 - 104,132 USD",201-500,Private,Consulting,Retail,,$500 million - $1 billion
+Business Intelligence Specialist,Cloudify Corp.,,"London, UK","141,018 - 181,170",1-10,Government,AI & Robotics,Technology,,$100 million - $500 million
+Data Scientist,NextGen Analytics ,4.4,"Tokyo, Japan","70,011 - 113,466 USD",501-1000,-,Business Intelligence,Consulting,2002.0,$5 million - $10 million
+Data Scientist,Quantify Co. ,3.0,"Berlin, Germany",142306 - 184688 USD yearly,5001-10000,-,Healthcare AI,Healthcare,,$1 billion+
+Data Analyst,Quantify Co. Inc.,,"Bangalore, India","137,518 - 151,199",501-1000,Private,Cloud Computing,Services,2008.0,<$5 million
+Data Analyst,Cloudify Corp.,4.1,"Cape Town, South Africa","110,394 - 150,718 USD",201-500,-,Business Intelligence,Consulting,,$100 million - $500 million
+Machine Learning Engineer,DataTech Solutions Inc. Inc.,,"Berlin, Germany","82,617 - 95,182 USD per annum",1001-5000,Government,Healthcare AI,Retail,2013.0,$10 million - $50 million
+Data Analyst,Cloudify Corp. Inc.,,"Cape Town, South Africa",N/A,1001-5000,Self-employed,Consulting,Software & Services,2001.0,$100 million - $500 million
+Business Intelligence Specialist,Cloudify Corp. ,4.3,"Tokyo, Japan",N/A,1001-5000,Public Company,Consulting,Consulting,2005.0,$100 million - $500 million
+Data Scientist,Cloudify Corp. Inc.,,"London, UK","149,838 - 194,335 USD",1001-5000,Self-employed,E-commerce,Retail,2003.0,$10 million - $50 million
+Data Analyst,"Quantify Co.
+",,"Toronto, Canada","78,030 - 98,184 USD",51-200,Private,Information Technology,Healthcare,2001.0,$100 million - $500 million
+Business Intelligence Specialist,"Quantify Co.
+",3.0,"Sydney, Australia",N/A,51-200,Self-employed,Business Intelligence,Services,,$1 billion+
+Business Intelligence Specialist,"InsightNow
+",,"Toronto, Canada",134766 - 173640 USD yearly,5001-10000,Subsidiary,E-commerce,Retail,,$5 million - $10 million
+Machine Learning Engineer,"InfoWave
+",4.7,"Sydney, Australia","132,684 - 149,407 USD",51-200,Private,Analytics,Consulting,2008.0,$1 billion+
+Business Intelligence Specialist,"AI Future Ltd
+",,"New York, USA","111,964 - 154,863",11-50,Government,AI & Robotics,Consulting,1994.0,$10 million - $50 million
+Data Scientist,"DeepAI Labs
+",,"Sydney, Australia",78191 - 137922 USD yearly,201-500,-,Information Technology,Software & Services,,$5 million - $10 million
+Machine Learning Engineer,NeuroData Systems Inc.,,"Toronto, Canada",66258 - 91884 USD yearly,1001-5000,-,Healthcare AI,Software & Services,,$100 million - $500 million
+Data Engineer,"DataTech Solutions Inc.
+",,"Paris, France",N/A,51-200,Public Company,E-commerce,Technology,,<$5 million
+Data Engineer,NeuroData Systems,,"New York, USA","108,929 - 135,552 USD",51-200,Private,Consulting,Technology,2020.0,$1 billion+
+Data Engineer,"DeepAI Labs
+",,"London, UK",149742 - 190191 USD yearly,1001-5000,Public Company,Analytics,Software & Services,2009.0,$10 million - $50 million
+Machine Learning Engineer,"DataTech Solutions Inc.
+",,"Bangalore, India","131,176 - 172,200",1-10,Self-employed,Business Intelligence,Consulting,2002.0,$1 billion+
+Data Analyst,Cloudify Corp.,,"Paris, France","110,678 - 142,897 USD per annum",201-500,Self-employed,Healthcare AI,Consulting,,$1 billion+
+Data Scientist,NextGen Analytics,3.6,"San Francisco, USA","73,447 - 88,694",1001-5000,Subsidiary,Cloud Computing,Services,,$5 million - $10 million
+Business Intelligence Specialist,DeepAI Labs Inc.,,"Cape Town, South Africa","95,986 - 147,894 USD",1-10,Self-employed,E-commerce,Consulting,2012.0,<$5 million
+Machine Learning Engineer,InfoWave Inc.,2.6,"Toronto, Canada",108015 - 141748 USD yearly,501-1000,Private,Analytics,Healthcare,,$10 million - $50 million
+Business Intelligence Specialist,"AI Future Ltd
+",,"Tokyo, Japan","92,717 - 110,151 USD",1001-5000,Public Company,Healthcare AI,Retail,2004.0,$10 million - $50 million
+Data Analyst,"VisionAI
+",,"Sydney, Australia",77790 - 92643 USD yearly,11-50,Self-employed,Healthcare AI,Software & Services,,$500 million - $1 billion
+Data Scientist,NeuroData Systems ,4.7,"London, UK","126,683 - 151,378 USD",11-50,Public Company,Business Intelligence,Services,,$100 million - $500 million
+Data Engineer,DeepAI Labs Inc.,4.5,"Cape Town, South Africa",68617 - 98886 USD yearly,1001-5000,Self-employed,Healthcare AI,Retail,,$1 billion+
+Data Engineer,"AI Future Ltd
+",4.9,"Sydney, Australia","127,811 - 160,389 USD per annum",5001-10000,-,Analytics,Technology,2007.0,$1 billion+
+Data Scientist,"NeuroData Systems
+",3.3,"Tokyo, Japan","89,552 - 122,228",5001-10000,Private,Cloud Computing,Technology,,$5 million - $10 million
+Data Analyst,InfoWave,3.8,"Cape Town, South Africa","80,210 - 101,429",5001-10000,-,Information Technology,Software & Services,1985.0,$500 million - $1 billion
+Data Engineer,"Cloudify Corp.
+",,"Cape Town, South Africa","125,278 - 176,379",1001-5000,Subsidiary,Healthcare AI,Technology,,$50 million - $100 million
+Data Scientist,"DataTech Solutions Inc.
+",,"Sydney, Australia","139,516 - 158,931",5001-10000,Self-employed,Consulting,Healthcare,,$5 million - $10 million
+Data Analyst,NeuroData Systems,,"Berlin, Germany","92,495 - 111,727 USD",1-10,Subsidiary,E-commerce,Retail,2006.0,$1 billion+
+Machine Learning Engineer,DeepAI Labs ,3.0,"Sydney, Australia","121,186 - 163,872",201-500,Private,AI & Robotics,Services,,$5 million - $10 million
+Machine Learning Engineer,InfoWave ,,"Sydney, Australia",145755 - 199829 USD yearly,51-200,-,Information Technology,Software & Services,2007.0,$10 million - $50 million
+Data Analyst,NextGen Analytics ,2.6,"Cape Town, South Africa","107,516 - 153,772",1-10,Government,Healthcare AI,Retail,1997.0,$5 million - $10 million
+Data Scientist,NextGen Analytics ,,"San Francisco, USA",78909 - 101954 USD yearly,501-1000,Private,Information Technology,Software & Services,,$1 billion+
+Business Intelligence Specialist,NeuroData Systems Inc.,2.9,"Tokyo, Japan",101750 - 122399 USD yearly,501-1000,Self-employed,Cloud Computing,Retail,,$500 million - $1 billion
+Data Engineer,Cloudify Corp. Inc.,,"Tokyo, Japan","114,596 - 162,849",5001-10000,Self-employed,Information Technology,Retail,,$500 million - $1 billion
+Data Engineer,"InfoWave
+",,"London, UK","141,230 - 176,146 USD per annum",5001-10000,Self-employed,Business Intelligence,Software & Services,2016.0,$5 million - $10 million
+Data Scientist,VisionAI ,,"Toronto, Canada","140,147 - 181,054 USD",1001-5000,Public Company,Business Intelligence,Retail,,$100 million - $500 million
+Business Intelligence Specialist,"DeepAI Labs
+",,"San Francisco, USA","149,226 - 201,385",501-1000,Government,Business Intelligence,Technology,,$5 million - $10 million
+Data Analyst,"Cloudify Corp.
+",,"Tokyo, Japan","133,464 - 190,758",51-200,Private,E-commerce,Services,2002.0,$10 million - $50 million
+Data Scientist,Cloudify Corp.,,"Bangalore, India","88,047 - 111,289",501-1000,Self-employed,Cloud Computing,Technology,1986.0,$5 million - $10 million
+Data Scientist,"NeuroData Systems
+",4.1,"Berlin, Germany","121,918 - 138,507 USD per annum",1-10,-,Analytics,Services,,$500 million - $1 billion
+Machine Learning Engineer,Cloudify Corp. ,3.2,"Berlin, Germany","90,437 - 135,508 USD",11-50,Government,Analytics,Software & Services,,$5 million - $10 million
+Data Analyst,DataTech Solutions Inc.,3.2,"Tokyo, Japan",144058 - 189663 USD yearly,11-50,-,Healthcare AI,Consulting,1992.0,$10 million - $50 million
+Machine Learning Engineer,VisionAI ,4.3,"Tokyo, Japan","134,420 - 188,617 USD per annum",11-50,-,E-commerce,Services,,<$5 million
+Business Intelligence Specialist,"AI Future Ltd
+",,"Tokyo, Japan",60895 - 87985 USD yearly,11-50,Government,Cloud Computing,Consulting,1999.0,$10 million - $50 million
+Data Analyst,InsightNow,,"Bangalore, India","149,925 - 192,858",1001-5000,Private,Cloud Computing,Consulting,2019.0,$5 million - $10 million
+Machine Learning Engineer,"VisionAI
+",,"Paris, France","121,712 - 181,345 USD per annum",5001-10000,Public Company,AI & Robotics,Retail,,<$5 million
+Data Engineer,AI Future Ltd,4.6,"Cape Town, South Africa",81566 - 113069 USD yearly,1-10,Self-employed,Business Intelligence,Healthcare,,<$5 million
+Data Engineer,VisionAI,,"Sydney, Australia","133,242 - 173,544",1001-5000,Private,E-commerce,Consulting,1980.0,$100 million - $500 million
+Data Scientist,DataTech Solutions Inc. Inc.,3.4,"San Francisco, USA","69,046 - 109,983 USD",51-200,Government,Analytics,Technology,,$50 million - $100 million
+Business Intelligence Specialist,NextGen Analytics Inc.,2.7,"Tokyo, Japan",N/A,501-1000,Government,Analytics,Healthcare,1994.0,$1 billion+
+Data Scientist,Cloudify Corp. Inc.,,"San Francisco, USA",90102 - 116322 USD yearly,51-200,Public Company,Cloud Computing,Technology,1987.0,$1 billion+
+Business Intelligence Specialist,InfoWave,3.1,"Berlin, Germany","118,515 - 167,691 USD",11-50,Self-employed,Information Technology,Services,2008.0,$100 million - $500 million
+Machine Learning Engineer,"DataTech Solutions Inc.
+",,"Toronto, Canada","135,511 - 166,410",11-50,Subsidiary,Analytics,Healthcare,2013.0,$50 million - $100 million
+Data Analyst,Cloudify Corp.,3.9,"Paris, France",66145 - 98716 USD yearly,5001-10000,-,Consulting,Healthcare,,$5 million - $10 million
+Data Analyst,"NextGen Analytics
+",,"Toronto, Canada","99,418 - 155,789 USD per annum",5001-10000,Government,Information Technology,Retail,,$100 million - $500 million
+Data Engineer,Quantify Co. Inc.,3.1,"Tokyo, Japan","118,954 - 153,272 USD",501-1000,Self-employed,Business Intelligence,Software & Services,,$500 million - $1 billion
+Data Engineer,InfoWave,4.7,"Cape Town, South Africa",133249 - 157471 USD yearly,11-50,Subsidiary,Cloud Computing,Software & Services,1993.0,$500 million - $1 billion
+Data Scientist,"VisionAI
+",4.2,"Paris, France","132,362 - 163,439",201-500,Government,Consulting,Consulting,,$100 million - $500 million
+Business Intelligence Specialist,VisionAI,,"Tokyo, Japan",108589 - 139096 USD yearly,1-10,-,Business Intelligence,Healthcare,1989.0,$10 million - $50 million
+Data Engineer,InfoWave Inc.,3.2,"Tokyo, Japan",134683 - 160787 USD yearly,501-1000,Self-employed,Consulting,Consulting,,$50 million - $100 million
+Machine Learning Engineer,"DeepAI Labs
+",,"London, UK","131,058 - 183,119 USD",501-1000,Private,AI & Robotics,Healthcare,1983.0,$50 million - $100 million
+Machine Learning Engineer,InsightNow,4.3,"Toronto, Canada",108916 - 122877 USD yearly,1001-5000,Government,Information Technology,Software & Services,,<$5 million
+Data Scientist,NeuroData Systems ,,"New York, USA","148,346 - 186,564 USD per annum",1-10,Private,Analytics,Technology,,$1 billion+
+Data Analyst,Cloudify Corp. Inc.,,"Sydney, Australia","89,603 - 119,262 USD",1001-5000,Self-employed,Information Technology,Software & Services,,$50 million - $100 million
+Data Engineer,VisionAI,4.1,"Berlin, Germany","116,873 - 169,137",501-1000,Private,Information Technology,Technology,,$10 million - $50 million
+Data Scientist,AI Future Ltd ,4.7,"London, UK","101,220 - 112,246 USD per annum",501-1000,Public Company,E-commerce,Software & Services,1999.0,$100 million - $500 million
+Machine Learning Engineer,InfoWave Inc.,,"Paris, France","78,343 - 133,517 USD",501-1000,Self-employed,Consulting,Software & Services,,$5 million - $10 million
+Data Scientist,DeepAI Labs Inc.,,"New York, USA","119,054 - 161,206 USD per annum",51-200,-,E-commerce,Services,,<$5 million
+Data Engineer,"Cloudify Corp.
+",4.3,"Bangalore, India",143086 - 163196 USD yearly,51-200,Subsidiary,AI & Robotics,Software & Services,,$50 million - $100 million
+Data Analyst,Cloudify Corp.,2.8,"Paris, France",132710 - 176293 USD yearly,1-10,Private,AI & Robotics,Consulting,2015.0,$100 million - $500 million
+Data Engineer,DeepAI Labs Inc.,,"Paris, France","133,339 - 159,247 USD per annum",1001-5000,Government,Analytics,Technology,,$10 million - $50 million
+Business Intelligence Specialist,Quantify Co.,,"Paris, France","70,082 - 103,748",11-50,Self-employed,Healthcare AI,Retail,2019.0,$50 million - $100 million
+Data Scientist,Quantify Co. ,,"Tokyo, Japan",109792 - 141388 USD yearly,51-200,Government,Analytics,Consulting,2000.0,$50 million - $100 million
+Data Analyst,Quantify Co. Inc.,,"Sydney, Australia",91775 - 123132 USD yearly,51-200,Government,Consulting,Software & Services,2016.0,$100 million - $500 million
+Data Engineer,Quantify Co.,,"Toronto, Canada","98,185 - 153,590 USD",5001-10000,Government,Healthcare AI,Technology,,$5 million - $10 million
+Data Analyst,Quantify Co. Inc.,4.5,"Sydney, Australia",122814 - 170971 USD yearly,501-1000,-,E-commerce,Retail,,$500 million - $1 billion
+Data Engineer,InfoWave,2.8,"Tokyo, Japan",140304 - 153207 USD yearly,5001-10000,Subsidiary,E-commerce,Software & Services,1980.0,$10 million - $50 million
+Machine Learning Engineer,"NeuroData Systems
+",,"Sydney, Australia","137,147 - 192,395 USD per annum",51-200,Private,Healthcare AI,Software & Services,,<$5 million
+Data Scientist,Quantify Co. ,,"Toronto, Canada","105,652 - 146,857 USD",201-500,Self-employed,Healthcare AI,Consulting,,<$5 million
+Data Scientist,DataTech Solutions Inc. ,4.1,"Toronto, Canada","132,339 - 152,833",501-1000,Government,Healthcare AI,Technology,2005.0,$5 million - $10 million
+Business Intelligence Specialist,NextGen Analytics,4.3,"Sydney, Australia","110,965 - 121,256 USD per annum",11-50,Subsidiary,AI & Robotics,Retail,1986.0,$10 million - $50 million
+Data Analyst,InsightNow Inc.,,"San Francisco, USA",101078 - 150201 USD yearly,501-1000,Government,AI & Robotics,Consulting,,$100 million - $500 million
+Machine Learning Engineer,Cloudify Corp.,,"Berlin, Germany","75,328 - 97,324",1001-5000,Public Company,E-commerce,Services,2018.0,$100 million - $500 million
+Business Intelligence Specialist,"NextGen Analytics
+",3.7,"San Francisco, USA","97,858 - 117,052 USD per annum",51-200,Government,Information Technology,Consulting,,$5 million - $10 million
+Machine Learning Engineer,NextGen Analytics Inc.,,"Paris, France","118,176 - 160,203 USD per annum",1-10,-,Information Technology,Technology,1998.0,$10 million - $50 million
+Machine Learning Engineer,NeuroData Systems ,,"Cape Town, South Africa","124,921 - 170,947 USD",501-1000,Private,Cloud Computing,Retail,2003.0,$1 billion+
+Business Intelligence Specialist,"NeuroData Systems
+",5.0,"Toronto, Canada","64,224 - 103,697",51-200,Private,Healthcare AI,Software & Services,1995.0,$1 billion+
+Data Engineer,DeepAI Labs Inc.,2.9,"Toronto, Canada","67,780 - 115,140",501-1000,Subsidiary,Analytics,Consulting,,$100 million - $500 million
+Data Analyst,NeuroData Systems,,"New York, USA","145,969 - 164,284 USD per annum",11-50,Public Company,Consulting,Technology,,$5 million - $10 million
+Data Engineer,Cloudify Corp. Inc.,3.4,"Berlin, Germany","96,467 - 151,995",201-500,Government,Consulting,Retail,1980.0,$500 million - $1 billion
+Business Intelligence Specialist,DeepAI Labs,,"Toronto, Canada","87,767 - 130,188",51-200,Subsidiary,Consulting,Retail,2016.0,$100 million - $500 million
+Business Intelligence Specialist,DeepAI Labs,,"New York, USA",N/A,5001-10000,Public Company,Healthcare AI,Services,,$5 million - $10 million
+Machine Learning Engineer,"Cloudify Corp.
+",,"Berlin, Germany","92,819 - 108,220",1001-5000,Self-employed,Analytics,Software & Services,,$500 million - $1 billion
+Machine Learning Engineer,NextGen Analytics,4.3,"Toronto, Canada","77,393 - 126,300 USD per annum",501-1000,Self-employed,Healthcare AI,Software & Services,,$1 billion+
+Data Scientist,"NextGen Analytics
+",3.7,"Paris, France",N/A,5001-10000,Private,AI & Robotics,Consulting,,$5 million - $10 million
+Business Intelligence Specialist,"Quantify Co.
+",2.7,"Cape Town, South Africa","117,684 - 150,699 USD per annum",1001-5000,Self-employed,Analytics,Services,,$1 billion+
+Machine Learning Engineer,AI Future Ltd,2.9,"Cape Town, South Africa","106,076 - 144,216",5001-10000,Public Company,Business Intelligence,Consulting,1985.0,$100 million - $500 million
+Data Engineer,InfoWave ,4.4,"Bangalore, India","139,551 - 182,943 USD per annum",1001-5000,Government,Cloud Computing,Healthcare,1983.0,$50 million - $100 million
+Business Intelligence Specialist,"AI Future Ltd
+",3.7,"San Francisco, USA","61,581 - 95,245",11-50,Government,E-commerce,Consulting,2014.0,$1 billion+
+Business Intelligence Specialist,AI Future Ltd,4.0,"Bangalore, India","67,925 - 104,006",1001-5000,Self-employed,E-commerce,Services,2005.0,$500 million - $1 billion
+Data Engineer,"NeuroData Systems
+",,"Berlin, Germany","86,633 - 106,815",201-500,-,AI & Robotics,Consulting,2007.0,<$5 million
+Machine Learning Engineer,AI Future Ltd Inc.,2.8,"Bangalore, India","146,252 - 204,791 USD per annum",1-10,Private,Analytics,Healthcare,1980.0,$50 million - $100 million
+Data Analyst,NeuroData Systems ,2.9,"Bangalore, India","75,473 - 87,396",5001-10000,Government,Cloud Computing,Retail,,$500 million - $1 billion
+Data Engineer,AI Future Ltd Inc.,,"New York, USA","134,302 - 155,238",11-50,Subsidiary,AI & Robotics,Retail,1987.0,$500 million - $1 billion
+Data Engineer,DataTech Solutions Inc.,4.6,"Toronto, Canada",N/A,51-200,Government,Analytics,Technology,,$5 million - $10 million
+Data Analyst,InsightNow Inc.,,"Bangalore, India","134,912 - 169,344 USD",501-1000,Self-employed,Information Technology,Technology,1994.0,$50 million - $100 million
+Data Scientist,VisionAI ,,"Tokyo, Japan",N/A,201-500,Private,Consulting,Technology,,$500 million - $1 billion
+Data Engineer,InsightNow Inc.,,"Toronto, Canada","131,638 - 191,476 USD per annum",11-50,Private,E-commerce,Software & Services,,$500 million - $1 billion
+Data Scientist,DeepAI Labs,,"Bangalore, India",N/A,501-1000,Public Company,E-commerce,Services,1983.0,$500 million - $1 billion
+Data Analyst,AI Future Ltd,,"Tokyo, Japan","71,128 - 119,189 USD",501-1000,Public Company,E-commerce,Software & Services,2017.0,$50 million - $100 million
+Machine Learning Engineer,InsightNow ,,"Paris, France",102762 - 133606 USD yearly,51-200,Public Company,AI & Robotics,Technology,1988.0,$5 million - $10 million
+Data Scientist,Quantify Co. Inc.,,"Berlin, Germany","87,215 - 126,831",201-500,Subsidiary,AI & Robotics,Software & Services,,$1 billion+
+Data Engineer,"DataTech Solutions Inc.
+",,"London, UK",N/A,11-50,Subsidiary,E-commerce,Retail,,$10 million - $50 million
+Machine Learning Engineer,DataTech Solutions Inc. Inc.,4.6,"Berlin, Germany","78,322 - 96,281 USD",1-10,Public Company,Analytics,Technology,,$500 million - $1 billion
+Data Scientist,InfoWave ,4.8,"New York, USA",85919 - 138254 USD yearly,5001-10000,Public Company,AI & Robotics,Consulting,1987.0,$50 million - $100 million
+Data Scientist,Quantify Co. Inc.,,"Sydney, Australia",N/A,1001-5000,Government,Analytics,Consulting,1993.0,$10 million - $50 million
+Data Analyst,"VisionAI
+",2.6,"Bangalore, India","132,179 - 173,572 USD",1-10,Subsidiary,E-commerce,Technology,2006.0,$500 million - $1 billion
+Data Engineer,InsightNow,,"Sydney, Australia","123,527 - 156,073",201-500,Subsidiary,Analytics,Software & Services,2000.0,<$5 million
+Data Analyst,DataTech Solutions Inc. Inc.,3.8,"London, UK",N/A,1001-5000,Public Company,Cloud Computing,Retail,1983.0,$100 million - $500 million
+Business Intelligence Specialist,"DeepAI Labs
+",,"Tokyo, Japan","63,697 - 119,798",501-1000,-,Analytics,Retail,,$100 million - $500 million
+Data Analyst,Quantify Co. Inc.,2.6,"Toronto, Canada",62612 - 107113 USD yearly,1-10,Subsidiary,Business Intelligence,Technology,2001.0,$1 billion+
+Data Analyst,DataTech Solutions Inc.,2.9,"Berlin, Germany","107,826 - 122,579",1001-5000,Self-employed,E-commerce,Retail,,$10 million - $50 million
+Data Analyst,"Quantify Co.
+",,"Sydney, Australia","82,833 - 139,178",11-50,Self-employed,Analytics,Services,,$5 million - $10 million
+Machine Learning Engineer,DataTech Solutions Inc. Inc.,4.6,"London, UK","140,134 - 164,610 USD",201-500,Public Company,Consulting,Healthcare,1984.0,$10 million - $50 million
+Data Analyst,Quantify Co.,,"Sydney, Australia",N/A,11-50,Public Company,AI & Robotics,Consulting,1996.0,$500 million - $1 billion
+Data Scientist,DataTech Solutions Inc. Inc.,,"London, UK","124,629 - 159,448",501-1000,Government,AI & Robotics,Services,2016.0,$5 million - $10 million
+Business Intelligence Specialist,AI Future Ltd,,"Bangalore, India","69,725 - 102,125 USD per annum",201-500,Public Company,AI & Robotics,Retail,,$100 million - $500 million
+Data Engineer,VisionAI,3.6,"Cape Town, South Africa","80,591 - 94,100 USD",51-200,Public Company,Business Intelligence,Services,,$500 million - $1 billion
+Data Analyst,"Cloudify Corp.
+",,"Cape Town, South Africa","124,349 - 144,414 USD",51-200,Private,E-commerce,Software & Services,,$5 million - $10 million
+Data Scientist,"DataTech Solutions Inc.
+",,"Berlin, Germany",75139 - 105347 USD yearly,201-500,Government,Cloud Computing,Software & Services,,$5 million - $10 million
+Data Analyst,NextGen Analytics ,3.0,"Bangalore, India","94,524 - 119,351",501-1000,Private,Analytics,Healthcare,1986.0,$500 million - $1 billion
+Data Analyst,NeuroData Systems Inc.,4.9,"San Francisco, USA",N/A,201-500,-,E-commerce,Retail,2010.0,$50 million - $100 million
+Data Analyst,AI Future Ltd Inc.,4.8,"San Francisco, USA","127,740 - 175,192 USD per annum",1-10,Government,Analytics,Technology,1993.0,$5 million - $10 million
+Data Scientist,NextGen Analytics,,"Toronto, Canada","142,211 - 161,902",51-200,Self-employed,AI & Robotics,Software & Services,,$100 million - $500 million
+Data Analyst,Cloudify Corp. Inc.,4.8,"Cape Town, South Africa",114997 - 132371 USD yearly,11-50,Public Company,AI & Robotics,Software & Services,2016.0,$1 billion+
+Data Analyst,NeuroData Systems ,,"Paris, France",134976 - 184884 USD yearly,1-10,Public Company,Cloud Computing,Services,,<$5 million
+Business Intelligence Specialist,"DeepAI Labs
+",,"Bangalore, India","62,651 - 94,793",51-200,Subsidiary,Healthcare AI,Healthcare,1986.0,$5 million - $10 million
+Data Analyst,VisionAI ,,"Cape Town, South Africa","84,633 - 123,581 USD per annum",5001-10000,Government,Healthcare AI,Retail,2003.0,$100 million - $500 million
+Machine Learning Engineer,AI Future Ltd ,,"London, UK","128,719 - 175,987 USD",11-50,Public Company,Business Intelligence,Software & Services,1995.0,$50 million - $100 million
+Data Scientist,"DeepAI Labs
+",,"San Francisco, USA","76,236 - 130,877 USD",11-50,Subsidiary,Healthcare AI,Retail,2008.0,$1 billion+
+Business Intelligence Specialist,InfoWave ,,"Berlin, Germany","110,667 - 123,920 USD per annum",5001-10000,-,Business Intelligence,Technology,1994.0,$10 million - $50 million
+Business Intelligence Specialist,NeuroData Systems,4.7,"Sydney, Australia","144,852 - 166,202 USD",11-50,Subsidiary,Cloud Computing,Healthcare,,$50 million - $100 million
+Data Analyst,VisionAI ,,"San Francisco, USA","112,055 - 160,359 USD",1-10,-,Consulting,Retail,,$10 million - $50 million
+Data Scientist,VisionAI,,"Tokyo, Japan","94,229 - 147,228",11-50,Public Company,Business Intelligence,Software & Services,,$500 million - $1 billion
+Data Analyst,Quantify Co.,,"Bangalore, India","113,031 - 148,476 USD",501-1000,Self-employed,Business Intelligence,Consulting,,$500 million - $1 billion
+Data Analyst,NeuroData Systems ,4.6,"Bangalore, India",N/A,11-50,Self-employed,Cloud Computing,Healthcare,2015.0,$500 million - $1 billion
+Data Analyst,"AI Future Ltd
+",,"Paris, France","103,426 - 137,784",501-1000,Subsidiary,Healthcare AI,Software & Services,2010.0,$1 billion+
+Data Engineer,InfoWave,3.7,"San Francisco, USA",N/A,1001-5000,Government,Cloud Computing,Services,1983.0,$5 million - $10 million
+Machine Learning Engineer,DeepAI Labs Inc.,,"London, UK",83639 - 98935 USD yearly,51-200,Self-employed,Analytics,Consulting,2020.0,<$5 million
+Business Intelligence Specialist,"Cloudify Corp.
+",4.4,"Cape Town, South Africa","124,169 - 139,938 USD per annum",501-1000,Government,E-commerce,Services,,$50 million - $100 million
+Data Scientist,"DataTech Solutions Inc.
+",4.3,"Tokyo, Japan","129,603 - 152,092 USD",1001-5000,Private,Business Intelligence,Technology,,$5 million - $10 million
+Data Scientist,NextGen Analytics ,2.9,"Bangalore, India","119,759 - 177,458",201-500,Self-employed,Analytics,Consulting,,$1 billion+
+Machine Learning Engineer,Quantify Co. Inc.,2.5,"London, UK","62,872 - 111,518 USD per annum",1-10,Subsidiary,Information Technology,Services,,$1 billion+
+Data Engineer,InfoWave,4.0,"Berlin, Germany","62,587 - 75,748 USD",201-500,Government,E-commerce,Software & Services,,$50 million - $100 million
+Machine Learning Engineer,InsightNow,3.3,"San Francisco, USA","139,381 - 195,303 USD per annum",201-500,Private,AI & Robotics,Consulting,1987.0,$50 million - $100 million
+Machine Learning Engineer,"InfoWave
+",4.4,"Tokyo, Japan","98,712 - 119,222 USD",501-1000,Government,Business Intelligence,Healthcare,,$5 million - $10 million
+Data Scientist,DataTech Solutions Inc.,,"London, UK","127,070 - 141,988 USD",51-200,Self-employed,Business Intelligence,Services,,$50 million - $100 million
+Data Scientist,"AI Future Ltd
+",,"Tokyo, Japan","100,987 - 138,905 USD",1-10,Private,Information Technology,Technology,,$10 million - $50 million
+Business Intelligence Specialist,InfoWave ,4.7,"Tokyo, Japan",83969 - 101429 USD yearly,201-500,Government,Cloud Computing,Services,,$500 million - $1 billion
+Machine Learning Engineer,"AI Future Ltd
+",4.2,"London, UK",N/A,501-1000,Government,Healthcare AI,Technology,,$1 billion+
+Data Analyst,InfoWave,4.7,"Sydney, Australia",74802 - 111755 USD yearly,1-10,Private,Cloud Computing,Healthcare,2000.0,$500 million - $1 billion
+Data Engineer,"InfoWave
+",,"San Francisco, USA",141033 - 157274 USD yearly,1001-5000,Self-employed,Business Intelligence,Services,,$5 million - $10 million
+Data Engineer,InfoWave,2.5,"San Francisco, USA","124,990 - 145,829 USD",5001-10000,Government,Consulting,Technology,,<$5 million
+Data Engineer,InsightNow Inc.,3.5,"Berlin, Germany","135,108 - 174,474 USD",5001-10000,Government,Healthcare AI,Consulting,,$500 million - $1 billion
+Data Scientist,AI Future Ltd Inc.,3.5,"Berlin, Germany","141,142 - 192,923",501-1000,-,Business Intelligence,Healthcare,,$10 million - $50 million
+Data Scientist,InsightNow Inc.,,"Tokyo, Japan","74,945 - 91,330 USD per annum",1-10,Subsidiary,Consulting,Healthcare,,$500 million - $1 billion
+Data Scientist,"DataTech Solutions Inc.
+",,"Berlin, Germany","85,679 - 107,969 USD",5001-10000,Government,Business Intelligence,Services,,<$5 million
+Business Intelligence Specialist,DataTech Solutions Inc.,,"Sydney, Australia",126086 - 144909 USD yearly,1-10,-,Information Technology,Retail,,$100 million - $500 million
+Machine Learning Engineer,"InfoWave
+",4.3,"Berlin, Germany","138,714 - 188,439",501-1000,Government,E-commerce,Retail,,$50 million - $100 million
+Data Analyst,Cloudify Corp. Inc.,4.5,"Paris, France","127,147 - 156,736",1001-5000,Self-employed,Business Intelligence,Technology,,$500 million - $1 billion
+Data Analyst,"Quantify Co.
+",,"Berlin, Germany",133699 - 175180 USD yearly,1001-5000,Self-employed,Cloud Computing,Services,1980.0,<$5 million
+Business Intelligence Specialist,Quantify Co.,4.2,"Bangalore, India","81,094 - 109,877",11-50,Private,Cloud Computing,Technology,2014.0,$10 million - $50 million
+Business Intelligence Specialist,"AI Future Ltd
+",,"Toronto, Canada","97,701 - 153,113 USD",201-500,Government,E-commerce,Healthcare,2000.0,<$5 million
+Data Analyst,InsightNow Inc.,,"Cape Town, South Africa","139,087 - 161,962 USD per annum",51-200,Government,Analytics,Healthcare,1984.0,$5 million - $10 million
+Data Engineer,AI Future Ltd Inc.,,"San Francisco, USA","81,093 - 129,365",1-10,Subsidiary,Healthcare AI,Healthcare,1989.0,$5 million - $10 million
+Data Analyst,InfoWave,,"Sydney, Australia","132,110 - 165,577 USD",5001-10000,Self-employed,Consulting,Retail,1994.0,$100 million - $500 million
+Data Scientist,"NeuroData Systems
+",,"Berlin, Germany","87,964 - 141,436",51-200,Subsidiary,Cloud Computing,Technology,,$100 million - $500 million
+Data Scientist,AI Future Ltd ,3.6,"New York, USA","102,065 - 137,058 USD",201-500,Subsidiary,Cloud Computing,Software & Services,,$100 million - $500 million
+Data Engineer,VisionAI Inc.,2.6,"Tokyo, Japan","72,577 - 93,547 USD",1001-5000,Private,Business Intelligence,Healthcare,2020.0,$1 billion+
+Business Intelligence Specialist,"AI Future Ltd
+",,"Berlin, Germany",80152 - 91708 USD yearly,1001-5000,Subsidiary,Information Technology,Software & Services,1984.0,$5 million - $10 million
+Data Analyst,NeuroData Systems,3.9,"Bangalore, India",119129 - 170430 USD yearly,201-500,Subsidiary,Information Technology,Services,1987.0,$500 million - $1 billion
+Data Engineer,AI Future Ltd,4.3,"Tokyo, Japan","73,911 - 102,905",501-1000,Private,Cloud Computing,Services,,$1 billion+
+Data Scientist,"VisionAI
+",3.8,"Paris, France","131,529 - 160,860 USD per annum",51-200,Self-employed,Consulting,Software & Services,2015.0,<$5 million
+Data Scientist,DataTech Solutions Inc. Inc.,3.8,"Bangalore, India",105069 - 128945 USD yearly,1001-5000,-,Analytics,Technology,1991.0,$100 million - $500 million
+Data Analyst,InsightNow,3.0,"San Francisco, USA","132,045 - 146,838",1001-5000,Private,Cloud Computing,Software & Services,,$10 million - $50 million
+Data Analyst,"Quantify Co.
+",2.8,"Toronto, Canada","119,067 - 150,585",1001-5000,-,Analytics,Retail,,$1 billion+
+Data Analyst,"NextGen Analytics
+",2.5,"Toronto, Canada","143,995 - 182,576",5001-10000,Subsidiary,Analytics,Healthcare,,$50 million - $100 million
+Business Intelligence Specialist,DeepAI Labs ,3.7,"London, UK","70,744 - 99,134 USD per annum",501-1000,Public Company,Cloud Computing,Healthcare,2020.0,$500 million - $1 billion
+Data Scientist,DataTech Solutions Inc.,,"Cape Town, South Africa","64,804 - 110,953",501-1000,-,Healthcare AI,Healthcare,,$50 million - $100 million
+Machine Learning Engineer,InfoWave ,2.8,"Paris, France","61,388 - 114,817 USD per annum",5001-10000,-,Analytics,Retail,,$5 million - $10 million
+Machine Learning Engineer,"InfoWave
+",,"Tokyo, Japan",N/A,5001-10000,Government,Business Intelligence,Software & Services,,$5 million - $10 million
+Data Scientist,InsightNow ,,"New York, USA",N/A,1001-5000,Subsidiary,AI & Robotics,Healthcare,,$1 billion+
+Data Analyst,"InfoWave
+",,"Tokyo, Japan","70,202 - 114,062",201-500,Public Company,E-commerce,Consulting,,$1 billion+
+Business Intelligence Specialist,InfoWave,3.8,"Sydney, Australia","70,104 - 113,824",11-50,Public Company,Analytics,Technology,2003.0,$500 million - $1 billion
+Machine Learning Engineer,NextGen Analytics ,,"Sydney, Australia",137436 - 158003 USD yearly,1-10,Public Company,Information Technology,Technology,2016.0,$5 million - $10 million
+Data Engineer,"DataTech Solutions Inc.
+",,"London, UK","113,143 - 162,422 USD",1001-5000,Self-employed,Cloud Computing,Software & Services,,$100 million - $500 million
+Business Intelligence Specialist,"VisionAI
+",,"Cape Town, South Africa",N/A,501-1000,Public Company,Cloud Computing,Technology,,$100 million - $500 million
+Data Engineer,"AI Future Ltd
+",3.4,"Berlin, Germany",N/A,501-1000,-,E-commerce,Technology,2018.0,$5 million - $10 million
+Business Intelligence Specialist,InfoWave,4.7,"Berlin, Germany","77,082 - 126,631 USD",5001-10000,Self-employed,E-commerce,Retail,,$1 billion+
+Data Scientist,NeuroData Systems Inc.,,"Paris, France",135513 - 151916 USD yearly,11-50,Subsidiary,Healthcare AI,Technology,,$100 million - $500 million
+Data Engineer,NextGen Analytics ,3.0,"Cape Town, South Africa",128126 - 138597 USD yearly,1001-5000,Public Company,Consulting,Services,2003.0,$5 million - $10 million
+Business Intelligence Specialist,InfoWave ,,"Cape Town, South Africa",96118 - 150722 USD yearly,5001-10000,Public Company,E-commerce,Retail,,$5 million - $10 million
+Data Analyst,NeuroData Systems Inc.,,"Cape Town, South Africa","112,183 - 170,403 USD per annum",5001-10000,Self-employed,AI & Robotics,Healthcare,,$1 billion+
+Machine Learning Engineer,"AI Future Ltd
+",,"San Francisco, USA","149,727 - 206,047 USD",11-50,Government,Information Technology,Software & Services,,$100 million - $500 million
+Business Intelligence Specialist,AI Future Ltd,,"Berlin, Germany","110,374 - 146,630",1001-5000,-,Information Technology,Technology,,$50 million - $100 million
+Data Scientist,InsightNow ,3.0,"Cape Town, South Africa","64,726 - 98,301 USD per annum",1001-5000,Private,Analytics,Software & Services,,$10 million - $50 million
+Business Intelligence Specialist,"NextGen Analytics
+",3.8,"Berlin, Germany","133,284 - 181,487",51-200,Subsidiary,Business Intelligence,Retail,,$50 million - $100 million
+Data Engineer,DataTech Solutions Inc. ,2.9,"San Francisco, USA",N/A,51-200,Subsidiary,AI & Robotics,Retail,,$500 million - $1 billion
+Business Intelligence Specialist,NextGen Analytics Inc.,,"Sydney, Australia",136916 - 148708 USD yearly,1-10,Subsidiary,AI & Robotics,Services,2020.0,$500 million - $1 billion
+Machine Learning Engineer,DeepAI Labs Inc.,4.9,"Bangalore, India","72,190 - 108,334",1-10,-,Analytics,Services,,$5 million - $10 million
+Data Engineer,"Cloudify Corp.
+",4.9,"Sydney, Australia","90,783 - 148,980 USD per annum",5001-10000,Subsidiary,Business Intelligence,Technology,1992.0,$1 billion+
+Data Engineer,"DeepAI Labs
+",4.4,"Berlin, Germany","146,956 - 189,243 USD",5001-10000,-,Information Technology,Services,,$50 million - $100 million
+Data Engineer,Cloudify Corp. Inc.,,"Paris, France","135,584 - 153,988 USD",501-1000,Government,Healthcare AI,Retail,,$50 million - $100 million
+Machine Learning Engineer,VisionAI,,"Tokyo, Japan","61,549 - 115,727 USD per annum",201-500,-,AI & Robotics,Consulting,,$5 million - $10 million
+Data Engineer,"Cloudify Corp.
+",,"Tokyo, Japan",115567 - 139364 USD yearly,1001-5000,Subsidiary,Consulting,Services,,$5 million - $10 million
+Data Engineer,"Quantify Co.
+",,"Toronto, Canada","109,923 - 132,772 USD per annum",5001-10000,Self-employed,Analytics,Services,1980.0,$50 million - $100 million
+Business Intelligence Specialist,Quantify Co. ,,"Bangalore, India",134427 - 147553 USD yearly,1-10,Self-employed,Analytics,Software & Services,,$50 million - $100 million
+Data Scientist,VisionAI ,,"San Francisco, USA","93,779 - 126,332 USD",201-500,Private,Consulting,Healthcare,2018.0,$100 million - $500 million
+Data Engineer,"NeuroData Systems
+",,"Tokyo, Japan",126904 - 168852 USD yearly,1-10,Government,Cloud Computing,Services,2020.0,$1 billion+
+Machine Learning Engineer,DeepAI Labs Inc.,,"Berlin, Germany",N/A,51-200,Public Company,Consulting,Consulting,,$100 million - $500 million
+Business Intelligence Specialist,Cloudify Corp. Inc.,,"Cape Town, South Africa","119,020 - 156,151 USD per annum",11-50,Private,Analytics,Healthcare,,$500 million - $1 billion
+Data Scientist,"InsightNow
+",3.5,"Berlin, Germany","122,021 - 167,963 USD",1-10,Government,AI & Robotics,Software & Services,1996.0,<$5 million
+Business Intelligence Specialist,"Cloudify Corp.
+",,"Sydney, Australia","77,206 - 121,726 USD per annum",1-10,Private,Consulting,Consulting,,$1 billion+
+Data Engineer,Cloudify Corp. Inc.,2.8,"Cape Town, South Africa",142712 - 201792 USD yearly,501-1000,Self-employed,Cloud Computing,Consulting,2010.0,$1 billion+
+Data Scientist,VisionAI ,,"London, UK","60,012 - 104,308 USD per annum",51-200,Subsidiary,Healthcare AI,Retail,,$1 billion+
+Business Intelligence Specialist,Cloudify Corp.,,"Cape Town, South Africa","60,946 - 106,873",11-50,Government,E-commerce,Services,1995.0,$500 million - $1 billion
+Business Intelligence Specialist,"NextGen Analytics
+",,"Toronto, Canada","140,375 - 195,852",51-200,Self-employed,Cloud Computing,Services,1992.0,$5 million - $10 million
+Machine Learning Engineer,Cloudify Corp.,,"Bangalore, India","124,486 - 146,792",1-10,Public Company,Information Technology,Retail,1981.0,<$5 million
+Data Analyst,"Cloudify Corp.
+",4.3,"Toronto, Canada",N/A,1-10,Government,Business Intelligence,Consulting,,$1 billion+
+Business Intelligence Specialist,DeepAI Labs Inc.,4.2,"Tokyo, Japan",N/A,5001-10000,Public Company,Information Technology,Consulting,2005.0,$100 million - $500 million
+Business Intelligence Specialist,"Quantify Co.
+",,"Paris, France","75,985 - 132,822 USD per annum",201-500,Government,Business Intelligence,Healthcare,1982.0,$50 million - $100 million
+Data Scientist,"NeuroData Systems
+",,"Tokyo, Japan","65,529 - 124,335 USD",51-200,Government,Cloud Computing,Technology,2003.0,$1 billion+
+Machine Learning Engineer,"AI Future Ltd
+",,"New York, USA","96,188 - 144,506 USD",201-500,Public Company,Information Technology,Software & Services,,$500 million - $1 billion
+Data Engineer,Quantify Co. ,4.4,"London, UK","149,908 - 200,451",5001-10000,Self-employed,Information Technology,Software & Services,2002.0,$500 million - $1 billion
+Data Engineer,"AI Future Ltd
+",,"San Francisco, USA","105,523 - 144,274 USD per annum",1-10,Self-employed,E-commerce,Consulting,,<$5 million
+Business Intelligence Specialist,VisionAI ,,"Toronto, Canada","131,253 - 164,037",1001-5000,Government,Cloud Computing,Retail,2015.0,<$5 million
+Data Engineer,Quantify Co. Inc.,,"San Francisco, USA",60094 - 111907 USD yearly,1001-5000,Public Company,Information Technology,Retail,2003.0,$10 million - $50 million
+Data Scientist,NeuroData Systems Inc.,,"San Francisco, USA",97110 - 128251 USD yearly,1001-5000,Subsidiary,AI & Robotics,Software & Services,2013.0,<$5 million
+Machine Learning Engineer,Quantify Co.,,"Toronto, Canada",N/A,501-1000,Self-employed,E-commerce,Healthcare,,<$5 million
+Data Analyst,InsightNow,2.5,"Sydney, Australia","70,480 - 111,154 USD",51-200,-,E-commerce,Consulting,,$100 million - $500 million
+Data Scientist,AI Future Ltd ,2.7,"San Francisco, USA",N/A,1001-5000,Public Company,E-commerce,Technology,1992.0,$100 million - $500 million
+Machine Learning Engineer,NeuroData Systems Inc.,,"Sydney, Australia","115,977 - 132,799 USD per annum",5001-10000,Public Company,E-commerce,Retail,2001.0,$100 million - $500 million
+Data Engineer,VisionAI ,,"Tokyo, Japan","143,000 - 181,219",501-1000,Public Company,Business Intelligence,Services,,$10 million - $50 million
+Business Intelligence Specialist,VisionAI Inc.,2.5,"Bangalore, India","127,844 - 146,696",1-10,Subsidiary,Business Intelligence,Technology,2000.0,$1 billion+
+Data Analyst,"NeuroData Systems
+",,"Tokyo, Japan","94,732 - 128,789 USD per annum",11-50,Subsidiary,Cloud Computing,Software & Services,,$100 million - $500 million
+Machine Learning Engineer,AI Future Ltd ,4.5,"Sydney, Australia","135,527 - 151,776",1-10,Self-employed,E-commerce,Software & Services,,$10 million - $50 million
+Business Intelligence Specialist,NextGen Analytics,4.7,"Cape Town, South Africa",143084 - 194515 USD yearly,1-10,Subsidiary,Information Technology,Consulting,2014.0,$10 million - $50 million
+Data Engineer,"InsightNow
+",,"Sydney, Australia","135,399 - 178,476 USD",11-50,Government,Cloud Computing,Services,1989.0,$10 million - $50 million
+Data Scientist,VisionAI,,"Berlin, Germany","116,949 - 172,684 USD per annum",5001-10000,Public Company,Healthcare AI,Retail,,$50 million - $100 million
+Data Engineer,"InsightNow
+",,"Paris, France","135,499 - 151,370 USD",1001-5000,Government,E-commerce,Consulting,2002.0,$10 million - $50 million
+Data Analyst,InfoWave,4.4,"Tokyo, Japan","117,961 - 168,801 USD per annum",201-500,Private,Business Intelligence,Technology,2003.0,$1 billion+
+Data Scientist,AI Future Ltd,3.1,"Bangalore, India",N/A,1001-5000,Private,Cloud Computing,Services,2010.0,$10 million - $50 million
+Machine Learning Engineer,"NeuroData Systems
+",,"San Francisco, USA","78,526 - 134,078 USD",201-500,-,Information Technology,Consulting,1990.0,$10 million - $50 million
+Machine Learning Engineer,InfoWave ,2.6,"Berlin, Germany","95,561 - 149,010",5001-10000,Private,Information Technology,Consulting,2004.0,$50 million - $100 million
+Data Engineer,AI Future Ltd ,3.7,"London, UK","120,029 - 166,774 USD",1-10,Public Company,Cloud Computing,Consulting,,$500 million - $1 billion
+Machine Learning Engineer,DataTech Solutions Inc. ,,"Bangalore, India","125,700 - 153,779 USD",1001-5000,Subsidiary,E-commerce,Software & Services,,$5 million - $10 million
+Machine Learning Engineer,DeepAI Labs Inc.,4.1,"Paris, France","148,866 - 199,003 USD per annum",201-500,Public Company,Analytics,Services,,$50 million - $100 million
+Data Engineer,"Quantify Co.
+",4.1,"London, UK",128656 - 147519 USD yearly,5001-10000,Public Company,Analytics,Consulting,1984.0,$5 million - $10 million
+Data Analyst,Quantify Co.,,"Paris, France","143,472 - 201,859",11-50,Public Company,AI & Robotics,Technology,1991.0,$1 billion+
+Data Engineer,InfoWave ,4.0,"Cape Town, South Africa","63,418 - 96,962 USD",1001-5000,Government,Analytics,Retail,,$500 million - $1 billion
+Data Analyst,Quantify Co. Inc.,3.7,"London, UK","64,224 - 101,001 USD",51-200,Government,Business Intelligence,Healthcare,1992.0,<$5 million
+Machine Learning Engineer,VisionAI Inc.,,"Toronto, Canada",65482 - 115323 USD yearly,1001-5000,Subsidiary,E-commerce,Retail,2016.0,$100 million - $500 million
+Data Scientist,VisionAI Inc.,4.6,"Toronto, Canada","111,853 - 170,033 USD",501-1000,Government,Information Technology,Technology,,$50 million - $100 million
+Data Analyst,Cloudify Corp. Inc.,,"Cape Town, South Africa",127760 - 147081 USD yearly,5001-10000,Self-employed,Healthcare AI,Software & Services,2012.0,$5 million - $10 million
+Data Engineer,"NeuroData Systems
+",,"Sydney, Australia",N/A,201-500,-,Business Intelligence,Services,,$10 million - $50 million
+Machine Learning Engineer,AI Future Ltd,,"Tokyo, Japan",N/A,1001-5000,Government,Analytics,Services,,<$5 million
+Machine Learning Engineer,"DeepAI Labs
+",2.9,"London, UK","66,725 - 104,222",51-200,Self-employed,Healthcare AI,Consulting,2020.0,<$5 million
+Machine Learning Engineer,InsightNow,,"New York, USA","125,358 - 170,976 USD",501-1000,Government,Business Intelligence,Technology,,$50 million - $100 million
+Business Intelligence Specialist,VisionAI,4.0,"Toronto, Canada","96,452 - 147,068 USD per annum",1-10,Public Company,Analytics,Software & Services,2002.0,$5 million - $10 million
+Data Scientist,InfoWave ,3.3,"New York, USA",N/A,11-50,Public Company,Cloud Computing,Retail,2018.0,$50 million - $100 million
+Data Engineer,DeepAI Labs,,"Tokyo, Japan",109668 - 124102 USD yearly,5001-10000,-,AI & Robotics,Consulting,2010.0,<$5 million
+Data Analyst,DeepAI Labs Inc.,3.8,"Cape Town, South Africa",N/A,501-1000,Self-employed,AI & Robotics,Services,,$50 million - $100 million
+Data Engineer,DeepAI Labs ,,"London, UK",125063 - 169122 USD yearly,201-500,Public Company,Business Intelligence,Healthcare,1998.0,<$5 million
+Data Scientist,DataTech Solutions Inc. Inc.,4.1,"Toronto, Canada","114,346 - 151,480 USD",51-200,Subsidiary,Business Intelligence,Software & Services,2020.0,$500 million - $1 billion
+Data Analyst,Cloudify Corp.,,"New York, USA",N/A,51-200,Subsidiary,E-commerce,Healthcare,2016.0,$1 billion+
+Machine Learning Engineer,InsightNow ,,"Sydney, Australia",144626 - 163522 USD yearly,11-50,Self-employed,Healthcare AI,Retail,,$1 billion+
+Business Intelligence Specialist,DataTech Solutions Inc. ,,"San Francisco, USA","87,297 - 135,137",5001-10000,Subsidiary,AI & Robotics,Technology,1997.0,$10 million - $50 million
+Business Intelligence Specialist,"NeuroData Systems
+",,"London, UK","100,407 - 156,627",1001-5000,Private,Cloud Computing,Services,,$5 million - $10 million
+Data Analyst,VisionAI ,,"London, UK",N/A,5001-10000,Private,Business Intelligence,Software & Services,2008.0,$1 billion+
+Business Intelligence Specialist,"NeuroData Systems
+",,"San Francisco, USA","102,904 - 122,294 USD",5001-10000,-,Analytics,Technology,,$50 million - $100 million
+Data Engineer,AI Future Ltd,3.3,"Cape Town, South Africa","103,684 - 144,281 USD",1-10,-,Cloud Computing,Software & Services,,$500 million - $1 billion
+Machine Learning Engineer,"DeepAI Labs
+",,"San Francisco, USA","117,817 - 171,799 USD",51-200,Public Company,Analytics,Consulting,1987.0,$100 million - $500 million
+Data Engineer,NeuroData Systems,,"San Francisco, USA","78,554 - 134,714",501-1000,Public Company,Analytics,Software & Services,,$100 million - $500 million
+Business Intelligence Specialist,"DataTech Solutions Inc.
+",2.6,"Berlin, Germany",71287 - 109235 USD yearly,11-50,Self-employed,Healthcare AI,Retail,,$10 million - $50 million
+Machine Learning Engineer,NeuroData Systems,,"Cape Town, South Africa",N/A,5001-10000,Self-employed,Healthcare AI,Software & Services,,$500 million - $1 billion
+Business Intelligence Specialist,"VisionAI
+",4.9,"Cape Town, South Africa","107,638 - 143,333 USD per annum",1001-5000,Self-employed,Consulting,Consulting,,<$5 million
+Data Scientist,VisionAI,,"London, UK","105,693 - 155,305 USD per annum",501-1000,Private,E-commerce,Healthcare,,$100 million - $500 million
+Data Scientist,Cloudify Corp. Inc.,,"Toronto, Canada",131820 - 152241 USD yearly,201-500,Private,Consulting,Technology,,$1 billion+
+Business Intelligence Specialist,InfoWave ,3.9,"London, UK",70209 - 128664 USD yearly,1-10,-,Healthcare AI,Consulting,2015.0,$1 billion+
+Business Intelligence Specialist,Quantify Co. ,4.9,"Cape Town, South Africa",N/A,5001-10000,-,E-commerce,Consulting,2011.0,<$5 million
+Machine Learning Engineer,Quantify Co.,4.4,"Sydney, Australia",111115 - 161457 USD yearly,11-50,Public Company,Consulting,Consulting,,$50 million - $100 million
+Data Analyst,AI Future Ltd,,"London, UK","68,180 - 102,377 USD",1-10,Self-employed,Consulting,Software & Services,1998.0,$5 million - $10 million
+Business Intelligence Specialist,InfoWave Inc.,,"Paris, France","131,449 - 155,291 USD per annum",201-500,Public Company,Business Intelligence,Retail,,$1 billion+
+Business Intelligence Specialist,Quantify Co. ,5.0,"London, UK",N/A,1001-5000,Private,Analytics,Healthcare,,$5 million - $10 million
+Data Scientist,Quantify Co. Inc.,,"Cape Town, South Africa",126770 - 164565 USD yearly,201-500,Subsidiary,Business Intelligence,Technology,2007.0,$100 million - $500 million
+Business Intelligence Specialist,InsightNow ,,"New York, USA","134,468 - 176,139",1-10,-,Healthcare AI,Healthcare,1985.0,$500 million - $1 billion
+Data Engineer,Cloudify Corp. Inc.,3.8,"Toronto, Canada","146,997 - 200,822 USD",1001-5000,Self-employed,Cloud Computing,Retail,,$100 million - $500 million
+Data Scientist,VisionAI Inc.,,"Cape Town, South Africa","115,183 - 148,311",51-200,Public Company,Information Technology,Healthcare,,$500 million - $1 billion
+Data Engineer,Cloudify Corp.,4.1,"Cape Town, South Africa",N/A,51-200,Self-employed,Information Technology,Consulting,2011.0,$5 million - $10 million
+Data Engineer,AI Future Ltd ,,"Bangalore, India","61,861 - 120,451 USD",501-1000,Public Company,Analytics,Healthcare,,$1 billion+
+Machine Learning Engineer,"Cloudify Corp.
+",3.7,"Tokyo, Japan","79,014 - 128,043 USD per annum",5001-10000,Government,E-commerce,Services,,$500 million - $1 billion
+Machine Learning Engineer,InsightNow ,,"Berlin, Germany",N/A,201-500,Government,Healthcare AI,Consulting,2010.0,$50 million - $100 million
+Business Intelligence Specialist,VisionAI ,,"New York, USA","118,827 - 153,862",501-1000,Self-employed,Information Technology,Software & Services,,$1 billion+
+Business Intelligence Specialist,InfoWave ,,"Berlin, Germany",136569 - 172203 USD yearly,5001-10000,Self-employed,Business Intelligence,Healthcare,2017.0,$100 million - $500 million
+Data Analyst,Quantify Co. ,3.9,"Berlin, Germany",N/A,1-10,-,AI & Robotics,Healthcare,,$5 million - $10 million
+Data Analyst,"Cloudify Corp.
+",2.6,"New York, USA","146,062 - 170,271 USD",1001-5000,Private,AI & Robotics,Retail,,$500 million - $1 billion
+Data Engineer,Quantify Co.,,"Bangalore, India",69924 - 121787 USD yearly,51-200,Government,Consulting,Consulting,1990.0,$10 million - $50 million
+Data Scientist,NextGen Analytics Inc.,3.3,"Bangalore, India",94690 - 116350 USD yearly,1-10,Government,Business Intelligence,Retail,2005.0,$500 million - $1 billion
+Business Intelligence Specialist,"AI Future Ltd
+",,"Toronto, Canada","73,926 - 112,865",1-10,Private,AI & Robotics,Software & Services,,$1 billion+
+Business Intelligence Specialist,DataTech Solutions Inc. Inc.,2.9,"New York, USA","94,922 - 114,857",201-500,-,Information Technology,Retail,,$50 million - $100 million
+Business Intelligence Specialist,"AI Future Ltd
+",,"Berlin, Germany","107,044 - 138,896",201-500,Private,AI & Robotics,Consulting,,<$5 million
+Business Intelligence Specialist,"Cloudify Corp.
+",2.9,"Paris, France",99173 - 154778 USD yearly,1-10,Self-employed,Consulting,Services,,$500 million - $1 billion
+Machine Learning Engineer,Quantify Co.,3.0,"Sydney, Australia","130,851 - 183,017",201-500,-,Healthcare AI,Software & Services,,<$5 million
+Data Analyst,DataTech Solutions Inc. Inc.,,"San Francisco, USA",N/A,501-1000,Public Company,AI & Robotics,Software & Services,,$500 million - $1 billion
+Data Scientist,VisionAI,3.1,"New York, USA","66,548 - 96,689 USD",201-500,-,Analytics,Retail,1984.0,<$5 million
+Business Intelligence Specialist,"InfoWave
+",2.7,"Paris, France","148,918 - 185,264",1-10,Self-employed,Analytics,Consulting,1993.0,$100 million - $500 million
+Machine Learning Engineer,DeepAI Labs,2.8,"Paris, France","108,487 - 154,755 USD per annum",201-500,Public Company,Information Technology,Technology,,$1 billion+
+Machine Learning Engineer,DataTech Solutions Inc. Inc.,2.7,"London, UK","145,426 - 194,336",201-500,Self-employed,Healthcare AI,Healthcare,1988.0,$5 million - $10 million
+Data Analyst,NeuroData Systems Inc.,3.5,"Cape Town, South Africa",138154 - 159950 USD yearly,501-1000,Private,Cloud Computing,Consulting,2006.0,$100 million - $500 million
+Machine Learning Engineer,InsightNow,5.0,"Cape Town, South Africa","130,742 - 174,004 USD per annum",201-500,Self-employed,Business Intelligence,Consulting,1983.0,<$5 million
+Machine Learning Engineer,VisionAI Inc.,2.9,"New York, USA",97363 - 121098 USD yearly,51-200,Subsidiary,Healthcare AI,Software & Services,1986.0,$100 million - $500 million
+Machine Learning Engineer,Quantify Co.,3.7,"Berlin, Germany","118,303 - 167,146",201-500,Public Company,Consulting,Technology,,$5 million - $10 million
+Data Scientist,InsightNow Inc.,,"Toronto, Canada",N/A,501-1000,Government,Information Technology,Services,1989.0,$100 million - $500 million
+Business Intelligence Specialist,Quantify Co. Inc.,,"Toronto, Canada","95,349 - 118,601",11-50,Private,Information Technology,Consulting,1988.0,$1 billion+
+Business Intelligence Specialist,VisionAI Inc.,,"Toronto, Canada","139,119 - 159,394 USD per annum",501-1000,-,Business Intelligence,Software & Services,,$1 billion+
+Machine Learning Engineer,InfoWave Inc.,,"New York, USA","92,329 - 118,570",201-500,-,Business Intelligence,Retail,1989.0,$50 million - $100 million
+Data Scientist,DataTech Solutions Inc. Inc.,4.3,"Paris, France","122,818 - 178,473 USD",201-500,Government,Business Intelligence,Software & Services,2015.0,$500 million - $1 billion
+Business Intelligence Specialist,"InsightNow
+",3.4,"Berlin, Germany",N/A,1001-5000,Subsidiary,Analytics,Healthcare,2009.0,$50 million - $100 million
+Business Intelligence Specialist,Quantify Co. Inc.,,"Sydney, Australia","60,178 - 111,289 USD",201-500,Self-employed,Consulting,Retail,,$50 million - $100 million
+Data Analyst,"InfoWave
+",4.5,"Cape Town, South Africa","67,184 - 110,917",1-10,Private,E-commerce,Consulting,2009.0,$10 million - $50 million
+Data Analyst,Quantify Co.,3.9,"London, UK","91,278 - 136,643 USD",1001-5000,Government,Business Intelligence,Healthcare,,$10 million - $50 million
+Data Analyst,NeuroData Systems Inc.,3.2,"Tokyo, Japan","123,730 - 166,593 USD",201-500,Self-employed,Cloud Computing,Services,,$1 billion+
+Data Scientist,InsightNow Inc.,,"London, UK","70,085 - 87,252 USD per annum",51-200,Private,Analytics,Services,1989.0,$100 million - $500 million
+Data Scientist,Cloudify Corp. Inc.,4.9,"Sydney, Australia","118,177 - 176,523 USD",51-200,Public Company,AI & Robotics,Software & Services,,$50 million - $100 million
+Data Engineer,DeepAI Labs ,,"Sydney, Australia","77,295 - 107,381 USD per annum",5001-10000,Subsidiary,Business Intelligence,Services,,$1 billion+
+Data Scientist,Quantify Co. ,3.2,"Cape Town, South Africa","130,165 - 158,858 USD per annum",11-50,Self-employed,Analytics,Technology,1995.0,<$5 million
+Data Analyst,"InfoWave
+",,"London, UK","64,546 - 118,163",51-200,Public Company,Consulting,Services,2014.0,$100 million - $500 million
+Data Analyst,AI Future Ltd,,"London, UK","101,971 - 122,198 USD",1001-5000,-,Consulting,Healthcare,,$10 million - $50 million
+Data Engineer,Quantify Co. Inc.,3.3,"Sydney, Australia","78,274 - 132,707 USD",51-200,Private,E-commerce,Retail,,$10 million - $50 million
+Data Scientist,DeepAI Labs,4.0,"Cape Town, South Africa","96,428 - 119,254 USD",1-10,-,Healthcare AI,Healthcare,,$5 million - $10 million
+Business Intelligence Specialist,DeepAI Labs,,"Paris, France",N/A,5001-10000,Government,Consulting,Services,2003.0,$10 million - $50 million
+Data Analyst,DeepAI Labs ,4.9,"Toronto, Canada",118224 - 176820 USD yearly,5001-10000,Government,Cloud Computing,Technology,,$5 million - $10 million
+Data Engineer,InfoWave,,"Sydney, Australia","128,852 - 160,833 USD",501-1000,Government,AI & Robotics,Software & Services,,$50 million - $100 million
+Machine Learning Engineer,NeuroData Systems Inc.,4.3,"Toronto, Canada",110039 - 139009 USD yearly,1-10,Subsidiary,Cloud Computing,Services,,$5 million - $10 million
+Data Scientist,"DataTech Solutions Inc.
+",,"Berlin, Germany","97,707 - 135,045 USD per annum",201-500,Self-employed,Business Intelligence,Software & Services,,$50 million - $100 million
+Data Scientist,InfoWave ,,"Bangalore, India","122,395 - 177,893 USD",51-200,-,Information Technology,Consulting,1990.0,$5 million - $10 million
+Data Analyst,"VisionAI
+",3.4,"Bangalore, India","143,394 - 176,723 USD",51-200,Subsidiary,AI & Robotics,Retail,1992.0,$1 billion+
+Data Scientist,"InfoWave
+",,"Bangalore, India","107,516 - 123,796",5001-10000,Public Company,Information Technology,Technology,,$10 million - $50 million
+Business Intelligence Specialist,NextGen Analytics ,4.8,"Berlin, Germany","125,979 - 150,469 USD per annum",5001-10000,-,AI & Robotics,Services,2009.0,<$5 million
+Machine Learning Engineer,DataTech Solutions Inc. Inc.,,"London, UK","138,335 - 182,618",11-50,Self-employed,Cloud Computing,Software & Services,1987.0,$5 million - $10 million
+Machine Learning Engineer,InsightNow ,2.8,"Berlin, Germany","74,643 - 89,737 USD",5001-10000,Government,E-commerce,Software & Services,1992.0,<$5 million
+Data Engineer,InfoWave,,"New York, USA",N/A,1001-5000,Private,AI & Robotics,Software & Services,2018.0,$100 million - $500 million
+Machine Learning Engineer,Quantify Co. ,2.6,"Bangalore, India","105,591 - 138,672 USD per annum",5001-10000,-,Business Intelligence,Retail,2016.0,<$5 million
+Data Engineer,"DataTech Solutions Inc.
+",,"London, UK","130,402 - 140,685 USD",11-50,-,Healthcare AI,Consulting,2017.0,$50 million - $100 million
+Data Scientist,Quantify Co. ,,"Toronto, Canada","113,422 - 130,817",1-10,Government,AI & Robotics,Retail,,$1 billion+
+Data Analyst,Cloudify Corp.,,"Berlin, Germany","119,892 - 169,239",1001-5000,Government,Business Intelligence,Retail,,$1 billion+
+Business Intelligence Specialist,InsightNow,,"Tokyo, Japan","148,363 - 190,583 USD",201-500,Government,AI & Robotics,Software & Services,,$50 million - $100 million
+Data Engineer,"AI Future Ltd
+",2.7,"Tokyo, Japan","112,990 - 131,035 USD per annum",5001-10000,Government,Healthcare AI,Consulting,,$1 billion+
+Business Intelligence Specialist,DeepAI Labs Inc.,,"Sydney, Australia","79,316 - 119,110 USD",1-10,Subsidiary,Healthcare AI,Services,1994.0,<$5 million
+Data Scientist,DataTech Solutions Inc.,3.7,"London, UK","149,024 - 180,451 USD per annum",51-200,-,AI & Robotics,Software & Services,,$1 billion+
+Business Intelligence Specialist,InsightNow ,,"San Francisco, USA","105,038 - 150,462 USD",5001-10000,Private,E-commerce,Software & Services,,$10 million - $50 million
+Business Intelligence Specialist,VisionAI Inc.,2.6,"San Francisco, USA","99,720 - 155,992 USD per annum",201-500,Government,Analytics,Consulting,,$1 billion+
+Data Scientist,InfoWave Inc.,,"Sydney, Australia","80,487 - 123,693 USD",201-500,Subsidiary,Healthcare AI,Retail,,$1 billion+
+Data Analyst,DeepAI Labs,2.6,"London, UK","105,727 - 164,358 USD",5001-10000,Self-employed,Consulting,Services,,$10 million - $50 million
+Data Analyst,NextGen Analytics ,2.6,"Toronto, Canada","100,907 - 149,739 USD",1001-5000,Private,Cloud Computing,Software & Services,2001.0,<$5 million
+Data Engineer,DeepAI Labs,,"Cape Town, South Africa","115,203 - 142,676 USD",1001-5000,Government,Information Technology,Consulting,,$10 million - $50 million
+Data Engineer,AI Future Ltd Inc.,2.8,"Tokyo, Japan","147,475 - 179,727 USD per annum",501-1000,Subsidiary,Consulting,Services,,$500 million - $1 billion
+Data Scientist,"NeuroData Systems
+",3.2,"Bangalore, India","112,694 - 137,497 USD",1001-5000,-,AI & Robotics,Retail,,<$5 million
+Data Engineer,NeuroData Systems Inc.,,"Berlin, Germany","99,563 - 142,635",201-500,Self-employed,Consulting,Technology,,$10 million - $50 million
+Data Engineer,NeuroData Systems Inc.,4.2,"New York, USA",127662 - 149887 USD yearly,11-50,Self-employed,Healthcare AI,Consulting,,$100 million - $500 million
+Data Scientist,"NeuroData Systems
+",3.4,"Toronto, Canada",149824 - 179502 USD yearly,201-500,Subsidiary,AI & Robotics,Healthcare,,$10 million - $50 million
+Data Analyst,Quantify Co. ,4.2,"Paris, France","79,655 - 102,232 USD",11-50,Subsidiary,Healthcare AI,Services,,$50 million - $100 million
+Data Scientist,"InsightNow
+",3.2,"Bangalore, India","96,408 - 149,574 USD per annum",1001-5000,Private,Healthcare AI,Software & Services,1983.0,$10 million - $50 million
+Data Engineer,Cloudify Corp.,,"Tokyo, Japan","71,836 - 107,846 USD per annum",11-50,Private,AI & Robotics,Retail,,$50 million - $100 million
+Data Scientist,InsightNow,,"Tokyo, Japan","111,111 - 170,156 USD per annum",201-500,Public Company,Analytics,Software & Services,1991.0,$10 million - $50 million
+Business Intelligence Specialist,NextGen Analytics ,4.7,"Sydney, Australia",74806 - 105547 USD yearly,201-500,Self-employed,Business Intelligence,Consulting,,$50 million - $100 million
+Data Analyst,Cloudify Corp.,4.1,"New York, USA","148,027 - 173,734",501-1000,Government,Cloud Computing,Healthcare,2003.0,$100 million - $500 million
+Machine Learning Engineer,VisionAI Inc.,,"Bangalore, India","90,862 - 120,353 USD per annum",5001-10000,Public Company,Healthcare AI,Healthcare,,$1 billion+
+Data Scientist,Cloudify Corp.,,"Sydney, Australia",103610 - 160624 USD yearly,5001-10000,Private,Analytics,Healthcare,1996.0,$10 million - $50 million
+Business Intelligence Specialist,InfoWave ,3.6,"New York, USA",84083 - 135380 USD yearly,5001-10000,Self-employed,Analytics,Software & Services,2005.0,$500 million - $1 billion
+Data Analyst,DeepAI Labs,2.8,"San Francisco, USA",145089 - 163614 USD yearly,5001-10000,Subsidiary,Healthcare AI,Services,,$5 million - $10 million
+Data Engineer,DeepAI Labs ,,"Tokyo, Japan","109,456 - 156,837 USD per annum",1-10,Private,Business Intelligence,Software & Services,2009.0,$10 million - $50 million
+Machine Learning Engineer,DataTech Solutions Inc. Inc.,,"London, UK",N/A,51-200,Public Company,AI & Robotics,Software & Services,,$1 billion+
+Business Intelligence Specialist,VisionAI,3.1,"Toronto, Canada",94891 - 123762 USD yearly,201-500,Public Company,E-commerce,Technology,2018.0,$1 billion+
+Data Analyst,InsightNow Inc.,3.0,"New York, USA",94314 - 119746 USD yearly,11-50,Subsidiary,Healthcare AI,Software & Services,,$5 million - $10 million
+Data Analyst,"NextGen Analytics
+",,"Cape Town, South Africa","72,488 - 118,991 USD",1-10,Subsidiary,Business Intelligence,Services,2002.0,<$5 million
+Data Analyst,NeuroData Systems Inc.,,"Tokyo, Japan",N/A,501-1000,Private,Analytics,Consulting,,$10 million - $50 million
+Business Intelligence Specialist,Quantify Co.,,"London, UK","101,060 - 113,954 USD per annum",201-500,Subsidiary,Consulting,Services,,$100 million - $500 million
+Data Analyst,NeuroData Systems ,3.6,"Tokyo, Japan",124392 - 144305 USD yearly,1-10,Public Company,Analytics,Software & Services,1994.0,<$5 million
+Business Intelligence Specialist,"Cloudify Corp.
+",,"Berlin, Germany",124868 - 137541 USD yearly,51-200,Self-employed,Healthcare AI,Services,2011.0,$1 billion+
+Machine Learning Engineer,AI Future Ltd ,,"London, UK","126,681 - 154,558 USD per annum",501-1000,Private,Analytics,Services,1984.0,$1 billion+
+Business Intelligence Specialist,AI Future Ltd ,2.6,"Paris, France","73,902 - 105,105 USD per annum",1-10,Private,Healthcare AI,Healthcare,,$500 million - $1 billion
+Data Analyst,InfoWave,3.3,"Cape Town, South Africa","102,587 - 160,529 USD per annum",11-50,Private,Cloud Computing,Consulting,1983.0,$100 million - $500 million
+Data Engineer,NextGen Analytics,3.5,"Toronto, Canada","112,286 - 128,131 USD",5001-10000,Public Company,Analytics,Services,,$500 million - $1 billion
+Machine Learning Engineer,AI Future Ltd ,,"Bangalore, India","139,103 - 157,707",1001-5000,Private,Consulting,Retail,,$50 million - $100 million
+Business Intelligence Specialist,VisionAI ,,"Berlin, Germany","108,265 - 158,495 USD per annum",201-500,Self-employed,E-commerce,Software & Services,,$50 million - $100 million
+Machine Learning Engineer,Quantify Co. Inc.,3.8,"Bangalore, India","70,378 - 111,678",11-50,Public Company,Cloud Computing,Technology,,$10 million - $50 million
+Data Engineer,DataTech Solutions Inc.,4.8,"San Francisco, USA","72,384 - 112,835",51-200,Subsidiary,AI & Robotics,Retail,1981.0,$500 million - $1 billion
+Business Intelligence Specialist,"Quantify Co.
+",4.6,"Berlin, Germany",99013 - 129587 USD yearly,5001-10000,Self-employed,Healthcare AI,Retail,,$1 billion+
+Machine Learning Engineer,"InsightNow
+",,"Berlin, Germany",62348 - 72731 USD yearly,1-10,Private,Analytics,Healthcare,,$500 million - $1 billion
+Business Intelligence Specialist,InfoWave Inc.,,"Paris, France","71,486 - 89,683 USD per annum",1-10,Public Company,AI & Robotics,Software & Services,1992.0,$5 million - $10 million
+Business Intelligence Specialist,"Quantify Co.
+",3.6,"Berlin, Germany",120742 - 140452 USD yearly,201-500,Private,AI & Robotics,Technology,,$50 million - $100 million
+Business Intelligence Specialist,DataTech Solutions Inc. Inc.,4.0,"Bangalore, India","111,345 - 124,682",1-10,Private,E-commerce,Services,,<$5 million
+Business Intelligence Specialist,NextGen Analytics Inc.,,"Toronto, Canada",129246 - 140492 USD yearly,501-1000,Subsidiary,AI & Robotics,Consulting,,<$5 million
+Business Intelligence Specialist,InfoWave ,,"New York, USA","85,192 - 125,944",201-500,Public Company,Business Intelligence,Retail,,$5 million - $10 million
+Data Analyst,NextGen Analytics Inc.,,"Sydney, Australia","81,237 - 131,990 USD per annum",51-200,Self-employed,AI & Robotics,Healthcare,2010.0,$5 million - $10 million
+Machine Learning Engineer,Quantify Co. Inc.,,"Sydney, Australia","87,450 - 133,942 USD",1-10,Subsidiary,Cloud Computing,Consulting,1990.0,$1 billion+
+Data Analyst,"InfoWave
+",,"London, UK","64,546 - 118,163",51-200,Public Company,Consulting,Services,2014.0,$100 million - $500 million
+Business Intelligence Specialist,InfoWave ,4.7,"Tokyo, Japan",83969 - 101429 USD yearly,201-500,Government,Cloud Computing,Services,,$500 million - $1 billion
+Business Intelligence Specialist,"AI Future Ltd
+",,"Berlin, Germany","107,044 - 138,896",201-500,Private,AI & Robotics,Consulting,,<$5 million
+Data Analyst,Quantify Co. Inc.,4.5,"Sydney, Australia",122814 - 170971 USD yearly,501-1000,-,E-commerce,Retail,,$500 million - $1 billion
+Machine Learning Engineer,Cloudify Corp.,3.9,"Toronto, Canada","74,871 - 115,112 USD",1001-5000,Public Company,Healthcare AI,Healthcare,,$50 million - $100 million
+Data Scientist,NeuroData Systems ,4.7,"London, UK","126,683 - 151,378 USD",11-50,Public Company,Business Intelligence,Services,,$100 million - $500 million
+Business Intelligence Specialist,DeepAI Labs ,3.7,"London, UK","70,744 - 99,134 USD per annum",501-1000,Public Company,Cloud Computing,Healthcare,2020.0,$500 million - $1 billion
+Data Scientist,"DataTech Solutions Inc.
+",4.3,"Tokyo, Japan","129,603 - 152,092 USD",1001-5000,Private,Business Intelligence,Technology,,$5 million - $10 million
+Business Intelligence Specialist,NextGen Analytics Inc.,,"Toronto, Canada",129246 - 140492 USD yearly,501-1000,Subsidiary,AI & Robotics,Consulting,,<$5 million
+Data Engineer,AI Future Ltd ,,"Bangalore, India","61,861 - 120,451 USD",501-1000,Public Company,Analytics,Healthcare,,$1 billion+
+Data Analyst,AI Future Ltd,,"London, UK","68,180 - 102,377 USD",1-10,Self-employed,Consulting,Software & Services,1998.0,$5 million - $10 million
+Business Intelligence Specialist,InfoWave Inc.,,"Paris, France","131,449 - 155,291 USD per annum",201-500,Public Company,Business Intelligence,Retail,,$1 billion+
+Data Analyst,"Quantify Co.
+",2.8,"Toronto, Canada","119,067 - 150,585",1001-5000,-,Analytics,Retail,,$1 billion+
+Data Analyst,Cloudify Corp.,,"Berlin, Germany","119,892 - 169,239",1001-5000,Government,Business Intelligence,Retail,,$1 billion+
+Data Scientist,Cloudify Corp. Inc.,4.9,"Sydney, Australia","118,177 - 176,523 USD",51-200,Public Company,AI & Robotics,Software & Services,,$50 million - $100 million
+Machine Learning Engineer,NeuroData Systems Inc.,4.3,"Toronto, Canada",110039 - 139009 USD yearly,1-10,Subsidiary,Cloud Computing,Services,,$5 million - $10 million
+Machine Learning Engineer,DeepAI Labs Inc.,4.9,"Bangalore, India","72,190 - 108,334",1-10,-,Analytics,Services,,$5 million - $10 million
+Machine Learning Engineer,InfoWave,,"Cape Town, South Africa",N/A,5001-10000,Public Company,Healthcare AI,Retail,,$5 million - $10 million
+Data Scientist,InfoWave Inc.,,"Paris, France",127033 - 144611 USD yearly,501-1000,Public Company,Cloud Computing,Software & Services,2007.0,$100 million - $500 million
+Data Analyst,DeepAI Labs,2.8,"San Francisco, USA",145089 - 163614 USD yearly,5001-10000,Subsidiary,Healthcare AI,Services,,$5 million - $10 million
+Data Engineer,Quantify Co.,,"Bangalore, India",69924 - 121787 USD yearly,51-200,Government,Consulting,Consulting,1990.0,$10 million - $50 million
+Data Analyst,NeuroData Systems ,3.6,"Tokyo, Japan",124392 - 144305 USD yearly,1-10,Public Company,Analytics,Software & Services,1994.0,<$5 million
+Machine Learning Engineer,NeuroData Systems,,"Cape Town, South Africa",N/A,5001-10000,Self-employed,Healthcare AI,Software & Services,,$500 million - $1 billion
+Machine Learning Engineer,AI Future Ltd ,,"Bangalore, India","139,103 - 157,707",1001-5000,Private,Consulting,Retail,,$50 million - $100 million
+Data Scientist,VisionAI Inc.,,"Cape Town, South Africa","115,183 - 148,311",51-200,Public Company,Information Technology,Healthcare,,$500 million - $1 billion
